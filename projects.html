@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects | Aditya</title>
-  <meta name="description" content="Explore projects by Aditya Pratap Singh including AI assistant development, full-stack product systems, and responsive frontend work.">
+  <meta name="description" content="Explore Aditya Pratap Singh's AI mentorship platform, resume screening system, AI voice assistant, product management system, and portfolio projects.">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
   <!-- FONT AWESOME (for GitHub icon) -->
@@ -423,6 +423,7 @@
     background: linear-gradient(180deg, rgba(17, 22, 63, 0.8), rgba(11, 18, 48, 0.9));
   }
   </style>
+  <link rel="stylesheet" href="theme.css">
 </head>
 
 <body>
@@ -444,7 +445,6 @@
     <li><a href="skills.html">Skills</a></li>
     <li><a href="projects.html" class="active">Projects</a></li>
     <li><a href="services.html">Services</a></li>
-    <li><a href="blog.html">Blog</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
 </nav>
@@ -453,7 +453,7 @@
 <section class="projects-page">
   <h1  class="projects-title">My Projects</h1>
   <p class="reveal" style="max-width: 760px; margin: 0 auto 50px; text-align: center; color: #d1d5db; line-height: 1.8;">
-    A curated set of projects that reflects my work across AI assistants, full-stack systems, and modern frontend experiences.
+    Projects spanning AI mentorship, NLP-based resume screening, voice automation, full-stack product systems, and responsive frontend development.
   </p>
 
   <div class="projects-container">
@@ -464,19 +464,20 @@
         <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&q=80" alt="Jarvis AI Assistant" class="project-image">
       </div>
       <h2 class="reveal">Jarvis AI Assistant</h2>
-      <div class="project-tech">Python • Eel • Groq API • Face Authentication</div>
+      <div class="project-tech">Python • Speech Recognition • OpenCV • REST APIs • ADB</div>
 
       <h4 class="reveal">Objective</h4>
       <p class="reveal">
-        To create an intelligent desktop assistant that combines security,
-        voice interaction, live responses, and useful automation in one seamless workflow.
+        To create a voice-controlled assistant that combines authentication,
+        conversational responses, and hands-free system and mobile automation.
       </p>
 
       <h4 class="reveal">Description</h4>
       <p class="reveal">
-        A Python-based assistant built to deliver a more practical AI experience through
-        biometric face authentication, conversational responses, web-assisted answers,
-        and Android phone-control actions like opening apps, sending messages, and making calls.
+        A Python assistant that uses speech recognition and chatbot APIs for system
+        and mobile commands. It combines OpenCV face authentication, real-time web
+        search through REST APIs, and ADB automation for calling and messaging with
+        a connected phone.
       </p>
 
       <a class="github-link" href="https://github.com/Adityaps18/assistent" target="_blank" rel="noopener noreferrer">
@@ -490,23 +491,77 @@
         <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1200&q=80" alt="Product Management System" class="project-image">
       </div>
       <h2 class="reveal">Product Management System</h2>
-      <div class="project-tech">FastAPI • React • PostgreSQL • SQLAlchemy</div>
+      <div class="project-tech">FastAPI • Python • PostgreSQL • REST APIs • Swagger</div>
 
       <h4 class="reveal">Objective</h4>
       <p class="reveal">
-        To build a complete product workflow system with a responsive frontend,
-        reliable backend APIs, and persistent database-driven operations.
+        To build a secure product workflow system with persistent storage,
+        documented APIs, and controlled access to product operations.
       </p>
 
       <h4 class="reveal">Description</h4>
       <p class="reveal">
-        A full-stack application that handles product creation, updates, deletion,
-        and retrieval through RESTful APIs, while the React dashboard adds search,
-        sorting, and smoother management workflows. It showcases my ability to connect
-        backend architecture with a practical user-facing interface.
+        A FastAPI and PostgreSQL application exposing RESTful CRUD APIs for product
+        data. It includes authentication and role-based access control (RBAC), with
+        endpoints documented through Swagger/OpenAPI and a live deployment.
       </p>
 
       <a class="github-link" href="https://github.com/Adityaps18/product---management---system" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+    <!-- PROJECT 4 -->
+    <div class="project-card">
+      <div class="project-image-wrap">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1200&q=80" alt="AI mentorship platform" class="project-image">
+      </div>
+      <h2 class="reveal">AI Mentorship Platform</h2>
+      <div class="project-tech">Node.js · Express.js · React.js · MongoDB · Gemini API · Groq API · Docker Compose</div>
+
+      <h4 class="reveal">Objective</h4>
+      <p class="reveal">
+        To build a full-stack mentorship experience that uses large language models
+        to provide personalized recommendations and conversational support.
+      </p>
+
+      <h4 class="reveal">Description</h4>
+      <p class="reveal">
+        A team-developed MERN application integrating Gemini and Groq APIs for AI
+        mentorship recommendations and chat. It uses a component-based React frontend,
+        RESTful Node.js and Express backend, and Docker Compose for consistent
+        deployment. Work included API integration, debugging, frontend redesign,
+        and deployment across the product lifecycle.
+      </p>
+
+      <a class="github-link" href="https://github.com/Adityaps18/ai-mentorship-platform-for-women" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+    <!-- PROJECT 5 -->
+    <div class="project-card">
+      <div class="project-image-wrap">
+        <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&q=80" alt="AI resume screening dashboard" class="project-image">
+      </div>
+      <h2 class="reveal">AI Resume Screening System</h2>
+      <div class="project-tech">Python · Streamlit · Scikit-learn · NLP · Pandas · NumPy · PDF Parsing</div>
+
+      <h4 class="reveal">Objective</h4>
+      <p class="reveal">
+        To reduce manual resume shortlisting by predicting candidate fit and
+        surfacing how their skills compare with a job description.
+      </p>
+
+      <h4 class="reveal">Description</h4>
+      <p class="reveal">
+        A Streamlit application that parses PDF resumes, predicts job categories
+        with confidence scores, and extracts skills to show matched and missing
+        requirements. Two deployed Scikit-learn models handle job-category
+        prediction and hire/reject screening.
+      </p>
+
+      <a class="github-link" href="https://github.com/Adityaps18/resumescreening" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-github"></i> View on GitHub
       </a>
     </div>

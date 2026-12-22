@@ -91,7 +91,6 @@
     .nav-links a:focus-visible,
     .resume-btn:focus-visible,
     .github-link:focus-visible,
-    .blog-link:focus-visible,
     .contact-form button:focus-visible,
     .contact-form input:focus-visible,
     .contact-form textarea:focus-visible,
@@ -137,7 +136,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background-image: url("aps.JPG");
+      background-image: url("profile-photo.jpeg");
       background-size: cover;
       background-position: center 30%;
       filter: blur(6px);
@@ -845,98 +844,6 @@
 @media (max-width: 600px) {
   .contact-wrapper {
     padding: 40px 25px;
-  }
-}
-
-/* ================= BLOG SECTION ================= */
-
-.blog {
-  background: linear-gradient(180deg, rgba(9, 15, 42, 0.62), rgba(11, 18, 48, 0.78));
-  padding: 120px 0;
-  position: relative;
-}
-
-.blog-header {
-  text-align: center;
-  margin-bottom: 60px;
-}
-
-.blog-title {
-  font-size: 3rem;
-  font-weight: 700;
-  margin-bottom: 10px;
-  letter-spacing: 1px;
-}
-
-.blog-subtitle {
-  font-size: 0.95rem;
-  color: #9ca3af;
-}
-
-/* blog cards */
-.blog-container {
-  max-width: 1100px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 35px;
-  padding: 0 40px;
-}
-
-.blog-card {
-  background: #11163f;
-  padding: 32px 28px;
-  border-radius: 12px;
-  border: 1px solid rgba(155, 68, 236, 0.2);
-  transition: all 0.35s ease;
-}
-
-.blog-date {
-  display: block;
-  font-size: 0.85rem;
-  color: #9ca3af;
-  margin-bottom: 8px;
-}
-
-.blog-card h3 {
-  font-size: 1.4rem;
-  margin-bottom: 12px;
-  color: #9b44ec;
-}
-.blog-card p {
-  font-size: 1.02rem;
-  line-height: 1.8;
-  color: #d1d5db;
-  margin-bottom: 18px;
-}
-
-.blog-link {
-  text-decoration: none;
-  font-size: 0.95rem;
-  color: #9b44ec;
-  transition: all 0.3s ease;
-}
-
-.blog-link:hover {
-  letter-spacing: 1px;
-}
-
-/* hover effect */
-.blog-card:hover {
-  background: linear-gradient(135deg, #1a1f5f, #2a1f4f);
-  transform: scale(1.07);
-  box-shadow: 0 20px 40px rgba(155, 68, 236, 0.35);
-  border-color: #9b44ec;
-}
-
-/* ================= RESPONSIVE ================= */
-@media (max-width: 900px) {
-  .blog-container {
-    grid-template-columns: 1fr;
-  }
-
-  .blog-title {
-    font-size: 2.2rem;
   }
 }
 

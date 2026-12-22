@@ -1,0 +1,442 @@
+:root {
+  color-scheme: dark;
+  --theme-bg: #08090c;
+  --theme-surface: rgba(22, 23, 27, 0.66);
+  --theme-surface-strong: rgba(17, 18, 21, 0.88);
+  --theme-border: rgba(255, 255, 255, 0.1);
+  --theme-yellow: #ffd447;
+  --theme-yellow-bright: #ffe477;
+  --theme-text: #f7f4eb;
+  --theme-muted: #b9b5a9;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--theme-bg);
+}
+
+body {
+  color: var(--theme-text) !important;
+  background:
+    radial-gradient(ellipse at 12% 4%, rgba(255, 199, 45, 0.13), transparent 28%),
+    radial-gradient(ellipse at 88% 32%, rgba(255, 183, 0, 0.07), transparent 30%),
+    linear-gradient(145deg, #08090c 0%, #111215 48%, #08090c 100%) !important;
+}
+
+body::before {
+  background-image:
+    linear-gradient(rgba(255, 212, 71, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 212, 71, 0.035) 1px, transparent 1px) !important;
+}
+
+::selection {
+  color: #111;
+  background: var(--theme-yellow);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--theme-text);
+}
+
+.purple,
+.eyebrow,
+.footer a:hover {
+  color: var(--theme-yellow) !important;
+}
+
+.projects-title,
+.skills-title,
+.services-title,
+.contact-wrapper h2,
+.project-card h2,
+.project-card h3,
+.service-card h3,
+.skill-card h3,
+.certificate-card h3,
+.section-anchor h2,
+.related-header h2,
+.logo-text {
+  color: var(--theme-text) !important;
+}
+
+.navbar {
+  background: rgba(9, 10, 12, 0.78) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.nav-links a,
+.logo-text,
+.footer-links a,
+.social-icons a {
+  transition: color 180ms ease;
+}
+
+.nav-links a.active,
+.nav-links a:hover,
+.logo-link:hover .logo-text {
+  color: var(--theme-yellow) !important;
+}
+
+.hero::before {
+  filter: blur(4px) saturate(0.75) !important;
+}
+
+.overlay {
+  background: linear-gradient(90deg, rgba(5, 6, 8, 0.88), rgba(5, 6, 8, 0.48)) !important;
+}
+
+.about,
+.skills,
+.projects,
+.services,
+.contact,
+.about-page,
+.skills-page,
+.projects-page,
+.services-page,
+.contact-page,
+.certificates-page,
+.related-posts {
+  background: transparent !important;
+}
+
+.skill-card,
+.project-card,
+.service-card,
+.certificate-card,
+.contact-wrapper,
+.contact-container,
+.contact-info,
+.contact-form,
+.about-container,
+.about-img,
+.about-image,
+.about-content,
+.about-text,
+.edu,
+.article-hero,
+.content-grid,
+.article-body,
+.article-sidebar,
+.mini-card,
+.insight-box,
+.author-box,
+.related-card,
+.tags,
+.footer-container > div {
+  background: var(--theme-surface) !important;
+  border: 1px solid var(--theme-border) !important;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.045);
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+}
+
+.skill-card,
+.project-card,
+.service-card,
+.certificate-card,
+.related-card,
+.mini-card {
+  border-radius: 20px !important;
+  transition: transform 240ms ease, border-color 240ms ease, box-shadow 240ms ease, background 240ms ease;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.service-card:hover,
+.certificate-card:hover,
+.related-card:hover {
+  border-color: rgba(255, 212, 71, 0.34) !important;
+  background: rgba(41, 37, 23, 0.78) !important;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.42), 0 0 24px rgba(255, 255, 255, 0.045);
+  transform: translateY(-5px);
+}
+
+.project-image-wrap::after,
+.skill-image-wrap::after,
+.service-image-wrap::after {
+  background: linear-gradient(180deg, rgba(8, 9, 12, 0.02), rgba(8, 9, 12, 0.38)) !important;
+}
+
+.project-sub,
+.project-tech,
+.service-sub,
+.service-tools,
+.skill-sub,
+.skill-tools,
+.meta-row,
+.footer-left p,
+.footer-bottom {
+  color: var(--theme-muted) !important;
+}
+
+.resume-btn,
+.contact-form button,
+.github-link,
+.social-links a,
+.download-btn,
+button[type="submit"] {
+  border-color: rgba(255, 212, 71, 0.5) !important;
+}
+
+.resume-btn,
+.contact-form button,
+button[type="submit"] {
+  color: #14120a !important;
+  background: linear-gradient(135deg, var(--theme-yellow-bright), #efb923) !important;
+  box-shadow: 0 10px 28px rgba(255, 196, 32, 0.18);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 720px;
+}
+
+.hero-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 11px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  color: var(--theme-text);
+  background: rgba(255, 255, 255, 0.065);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 180ms ease, background 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.hero-cta-secondary:hover {
+  color: var(--theme-yellow);
+  background: rgba(255, 255, 255, 0.11);
+  border-color: rgba(255, 212, 71, 0.34);
+  transform: translateY(-2px);
+}
+
+.resume-btn:hover,
+.contact-form button:hover,
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #fff0a2, var(--theme-yellow)) !important;
+  box-shadow: 0 12px 34px rgba(255, 196, 32, 0.28);
+}
+
+.github-link,
+.footer a {
+  color: var(--theme-yellow) !important;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--theme-yellow) !important;
+  outline-offset: 4px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  color: var(--theme-text) !important;
+  background: rgba(8, 9, 12, 0.62) !important;
+  border: 1px solid rgba(255, 212, 71, 0.2) !important;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  border-color: var(--theme-yellow) !important;
+  box-shadow: 0 0 0 3px rgba(255, 212, 71, 0.13) !important;
+}
+
+.footer {
+  color: var(--theme-text) !important;
+  background: rgba(5, 6, 8, 0.9) !important;
+}
+
+.navbar,
+.skill-card,
+.project-card,
+.service-card,
+.blog-card,
+.certificate-card,
+.contact-wrapper,
+.contact-container,
+.contact-info,
+.contact-form,
+.about-container,
+.about-img,
+.about-image,
+.about-content,
+.about-text,
+.edu,
+.article-hero,
+.content-grid,
+.article-body,
+.article-sidebar,
+.mini-card,
+.insight-box,
+.author-box,
+.related-card,
+.tags,
+.footer-container > div {
+  border: none !important;
+}
+
+.contact-container,
+.contact-info,
+.contact-form {
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select,
+.social-links a {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  background: rgba(255, 255, 255, 0.045) !important;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  background: rgba(255, 255, 255, 0.075) !important;
+  box-shadow: none !important;
+}
+
+.social-links a {
+  background: rgba(255, 255, 255, 0.07) !important;
+}
+
+/* Keep content on the page surface without outlined or boxed panels. */
+.navbar,
+.footer,
+.skill-card,
+.project-card,
+.service-card,
+.certificate-card,
+.contact-wrapper,
+.contact-container,
+.contact-info,
+.contact-form,
+.about-container,
+.about-img,
+.about-image,
+.about-content,
+.about-text,
+.edu,
+.article-hero,
+.content-grid,
+.article-body,
+.article-sidebar,
+.mini-card,
+.insight-box,
+.author-box,
+.related-card,
+.tags,
+.footer-container > div {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.service-card:hover,
+.certificate-card:hover,
+.related-card:hover {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select,
+.social-links a,
+.hero-cta-secondary {
+  border: none !important;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  background: transparent !important;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  background: rgba(255, 255, 255, 0.04) !important;
+  box-shadow: none !important;
+}
+
+.navbar {
+  border-bottom: none !important;
+}
+
+.footer {
+  border-top: none !important;
+}
+
+*,
+*::before,
+*::after {
+  border: none !important;
+}
+
+.skill-card,
+.project-card,
+.service-card,
+.certificate-card,
+.related-card,
+.mini-card {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.cursor-ring {
+  border: none !important;
+  box-shadow: 0 0 0 1px rgba(255, 212, 71, 0.46) !important;
+}
+
+.cursor-dot {
+  background: var(--theme-yellow) !important;
+  box-shadow: 0 0 14px rgba(255, 212, 71, 0.75) !important;
+}
+
+.cursor-ring {
+  border-color: rgba(255, 212, 71, 0.46) !important;
+}
+
+.cursor-dot.hover {
+  background: #fff0a2 !important;
+}
+
+.cursor-ring.hover {
+  border-color: rgba(255, 212, 71, 0.75) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

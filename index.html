@@ -167,6 +167,7 @@
 
 
 </style>
+  <link rel="stylesheet" href="theme.css">
 </head>
 
 <body>
@@ -188,7 +189,6 @@
     <li><a href="skills.html">Skills</a></li>
     <li><a href="projects.html">Projects</a></li>
     <li><a href="services.html">Services</a></li>
-    <li><a href="blog.html">Blog</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
 
@@ -210,8 +210,10 @@
     <div class="hero-actions">
   <a href="adityaresume.pdf" class="resume-btn" target="_blank" rel="noopener noreferrer" download>
     <i class="fa-solid fa-download"></i>
-    Request Resume <span>→</span>
+    Download Resume <span>→</span>
   </a>
+  <a href="#projects" class="hero-cta hero-cta-secondary">Explore Projects</a>
+  <a href="#contact" class="hero-cta hero-cta-secondary">Contact Me</a>
 </div>
 
   </div>
@@ -222,13 +224,13 @@
 
     <!-- LEFT -->
     <div class="about-img">
-      <img src="aps.JPG" alt="Aditya Pratap Singh">
+      <img src="profile-photo.jpeg" alt="Portrait of Aditya Pratap Singh">
 
       <div class="reveal edu">
         <h4>Babu Banarasi Das University</h4>
         <p>B.Tech in Computer Science & Engineering</p>
         <p>2023 – 2027</p>
-        <p class="cgpa-text">CGPA: <strong>8.87</strong></p>
+        <p class="cgpa-text">CGPA: <strong>8.46</strong></p>
       </div>
     </div>
 
@@ -331,7 +333,7 @@
 
 </section>
 <!-- PROJECTS SECTION -->
-<section class="projects">
+<section class="projects" id="projects">
   <div class="projects-header">
     <h2 class="reveal projects-title">Projects</h2>
     <p class="reveal projects-subtitle">
@@ -347,12 +349,12 @@
         <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80" alt="Jarvis AI Assistant project" class="project-image">
       </div>
       <h3 class="reveal">Jarvis AI Assistant</h3>
-      <span class="project-sub">Python · Eel · Groq API · Face Authentication</span>
+      <span class="project-sub">Python · Speech Recognition · OpenCV · REST APIs · ADB</span>
       <p class="reveal">
-        Developed a desktop AI assistant that blends biometric face authentication,
-        voice commands, chat responses, web search summaries, and phone-control
-        automation into one experience. It reflects my ability to combine Python,
-        APIs, automation, and conversational AI into a feature-rich real-world tool.
+        Built an AI voice assistant that uses speech recognition and chatbot APIs
+        for hands-free system and mobile control. It combines OpenCV face
+        authentication, live web search, and ADB automation for calling and messaging
+        through a connected phone.
       </p>
        <a class="github-link" href="https://github.com/Adityaps18/assistent" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-github"></i> View on GitHub
@@ -365,12 +367,11 @@
         <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=900&q=80" alt="Product management system project" class="project-image">
       </div>
       <h3 class="reveal">Product Management System</h3>
-      <span class="project-sub">FastAPI · React · PostgreSQL · SQLAlchemy</span>
+      <span class="project-sub">FastAPI · Python · PostgreSQL · REST APIs · Swagger</span>
       <p class="reveal">
-        Created a full-stack product management platform with RESTful APIs, database
-        integration, and a clean React dashboard for creating, updating, filtering,
-        and organizing products. This project showcases my backend logic, database
-        design, and frontend workflow-building skills.
+        Built a full-stack product management system with PostgreSQL-backed CRUD
+        APIs, authentication, and role-based access control. Swagger/OpenAPI
+        documents the endpoints, and the project is deployed as a live application.
       </p>
        <a class="github-link" href="https://github.com/Adityaps18/product---management---system" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-github"></i> View on GitHub
@@ -391,6 +392,42 @@
         as well as my frontend development skills.
       </p>
        <a class="github-link" href="https://github.com/Adityaps18/portfolio" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project-card">
+      <div class="project-image-wrap">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&q=80" alt="AI mentorship platform" class="project-image">
+      </div>
+      <h3 class="reveal">AI Mentorship Platform</h3>
+      <span class="project-sub">Node.js · Express · React · MongoDB · Gemini API · Groq API · Docker Compose</span>
+      <p class="reveal">
+        Built a team-developed MERN platform for AI mentorship recommendations and
+        conversational support using Gemini and Groq. It pairs a component-based
+        React interface with REST APIs and Docker Compose deployment; my work covered
+        the product lifecycle, API integration, debugging, and frontend redesign.
+      </p>
+      <a class="github-link" href="https://github.com/Adityaps18/ai-mentorship-platform-for-women" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-github"></i> View on GitHub
+      </a>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="project-card">
+      <div class="project-image-wrap">
+        <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=900&q=80" alt="AI resume screening dashboard" class="project-image">
+      </div>
+      <h3 class="reveal">AI Resume Screening System</h3>
+      <span class="project-sub">Python · Streamlit · Scikit-learn · NLP · Pandas · NumPy</span>
+      <p class="reveal">
+        Created a Streamlit app that parses PDF resumes, predicts job categories
+        with confidence scores, and compares extracted candidate skills with a
+        target job description. Two deployed Scikit-learn models support category
+        prediction and hire/reject screening to reduce manual shortlisting.
+      </p>
+      <a class="github-link" href="https://github.com/Adityaps18/resumescreening" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-github"></i> View on GitHub
       </a>
     </div>
@@ -453,57 +490,8 @@
 
   </div>
 </section>
-<!-- BLOG SECTION -->
-<section class="blog">
-  <div class="blog-header reveal">
-    <h2 class="reveal blog-title">Blogs & Thoughts</h2>
-    <p class="reveal blog-subtitle">
-      Sharing my learnings, experiences, and thoughts on technology and development
-    </p>
-  </div>
-
-  <div class="blog-container">
-
-    <!-- Blog 1 -->
-    <div class="blog-card reveal">
-      <span class="blog-date">Jan 2025</span>
-      <h3 class="reveal">Why I Chose Computer Science</h3>
-      <p class="reveal">
-        In this blog, I share my journey of choosing Computer Science as my field,
-        my interest in problem solving, and how technology inspires me to build
-        meaningful solutions.
-      </p>
-      <a href="blog-detail.html?post=cs-journey" class="blog-link">Read More →</a>
-    </div>
-
-    <!-- Blog 2 -->
-    <div class="blog-card reveal">
-      <span class="blog-date">Feb 2025</span>
-      <h3 class="reveal">Learning Web Development as a Student</h3>
-      <p class="reveal">
-        This blog focuses on my experience of learning web development alongside
-        college studies, the challenges I faced, and how consistent practice
-        helped me improve my skills.
-      </p>
-      <a href="blog-detail.html?post=web-development-student" class="blog-link">Read More →</a>
-    </div>
-
-    <!-- Blog 3 -->
-    <div class="blog-card reveal">
-      <span class="blog-date">Mar 2025</span>
-      <h3 class="reveal">Learning Data Analysis as a CS Student</h3>
-      <p class="reveal">
-        In this blog, I share how I started learning data analysis using
-        Python, Pandas, and NumPy.
-      </p>
-      <a href="blog-detail.html?post=data-analysis-student" class="blog-link">Read More →</a>
-    </div>
-
-  </div>
-</section>
-
 <!-- CONTACT SECTION -->
-<section class="contact">
+<section class="contact" id="contact">
   <div class="contact-wrapper reveal">
 
     <h2>Get in Touch</h2>
@@ -636,7 +624,7 @@
     requestAnimationFrame(animateRing);
   })();
 
-  document.querySelectorAll('a, button, .skill-card, .project-card, .service-card, .blog-card, .contact-form button').forEach(el => {
+  document.querySelectorAll('a, button, .skill-card, .project-card, .service-card, .contact-form button').forEach(el => {
     el.addEventListener('mouseenter', () => {
       cursor.classList.add('hover');
       cursorRing.classList.add('hover');
