@@ -440,3 +440,18 @@ button:focus-visible {
     animation-iteration-count: 1 !important;
   }
 }
+
+.navbar {
+  will-change: transform;
+  transition: transform 240ms ease, background-color 180ms ease;
+}
+
+.navbar.navbar-hidden {
+  transform: translateY(-110%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar {
+    transition: none;
+  }
+}
